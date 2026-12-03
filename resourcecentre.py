@@ -1,5 +1,4 @@
 
-
 # ============================================================
 # Resource Centre System
 # ============================================================
@@ -24,6 +23,14 @@ laptops = [
     ["L002", "ASUS Vivobook", AVAILABLE, ""],
     ["L003", "HP Pavilion Plus 14", AVAILABLE, ""],
 ]
+
+
+# FIX 4: Function to print repeated headers
+def print_header(message):
+    print("")
+    print("==============================================")
+    print(message)
+    print("==============================================")
 
 
 # Function to count available items
@@ -64,10 +71,7 @@ def go():
 
         # Option 1: Add item
         if choice == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
+            print_header("Add an item")  # FIX 4
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -91,10 +95,7 @@ def go():
 
         # Option 2: Display available items
         elif choice == 2:
-            print("")
-            print("==============================================")
-            print("Display available items")
-            print("==============================================")
+            print_header("Display available items")  # FIX 4
 
             for i in cameras:
                 if i[2] == AVAILABLE:
@@ -106,10 +107,7 @@ def go():
 
         # Option 3: Loan item
         elif choice == 3:
-            print("")
-            print("==============================================")
-            print("Loan an item")
-            print("==============================================")
+            print_header("Loan an item")  # FIX 4
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -151,10 +149,7 @@ def go():
 
         # Option 4: Return item
         elif choice == 4:
-            print("")
-            print("==============================================")
-            print("Return an item")
-            print("==============================================")
+            print_header("Return an item")  # FIX 4
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -184,10 +179,7 @@ def go():
 
         # Option 5: Show available item counts
         elif choice == 5:
-            print("")
-            print("==============================================")
-            print("Number of available items")
-            print("==============================================")
+            print_header("Number of available items")  # FIX 4
             print("Cameras available:", count_available(cameras))
             print("Laptops available:", count_available(laptops))
 
@@ -200,4 +192,6 @@ def go():
     print("Good bye.")
 
 
+# FIX 3: Unused tag_unused() function removed
 go()
+
